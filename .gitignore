@@ -1,0 +1,67 @@
+### Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+### Build outputs
+/frontend/build/
+/frontend/dist/
+dist/
+build/
+
+### Environment files (sensitive)
+.env
+.env.*
+backend/.env
+frontend/.env
+
+### Logs
+.log
+logs/
+*.log
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+### OS files
+.DS_Store
+Thumbs.db
+
+### Editor and IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+### Coverage and test output
+/coverage/
+.nyc_output/
+
+### Misc caches
+.cache/
+.parcel-cache/
+.next/
+/.turbo/
+/.pnp/*
+
+### Dependency directories
+/backend/node_modules/
+/frontend/node_modules/
+
+### npm package lock (optional: keep if you want reproducible installs)
+# package-lock.json
+
+### Mac and system
+._*
+Icon?
+
+### Docker
+docker-compose.override.yml
+docker-compose.*.yml
+
+### Sensitive files
+*.pem
+*.key
+*.crt
